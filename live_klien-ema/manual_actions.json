@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "updated_at_utc": "2026-05-07T21:10:01.761296+00:00",
+  "actions": [
+    {
+      "id": "58625e1e-5b33-4181-9f3d-7392a3583816",
+      "action_type": "CLOSE_POSITION",
+      "symbol": "RENDERUSDT",
+      "timeframe": "15m",
+      "reason": "dashboard_manual_close",
+      "requested_by": "dashboard",
+      "requested_at_utc": "2026-05-07T21:09:17.562335+00:00",
+      "status": "COMPLETED",
+      "processed_at_utc": "2026-05-07T21:10:01.760591+00:00",
+      "result": "closed RENDERUSDT:15m"
+    }
+  ]
+}

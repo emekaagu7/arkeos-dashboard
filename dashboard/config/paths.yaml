@@ -1,0 +1,32 @@
+project_name: arkeos-dashboard
+
+paths:
+  # Repo root live folder (dashboard/../live_klien-ema)
+  live_klien_dir: ../live_klien-ema
+
+patterns:
+  enhancement_glob: "enhancement_logs_*.csv"
+  trades_glob: "trades_live*.csv"
+  equity_glob: "portfolio_equity_curve*.csv"
+
+defaults:
+  symbol: "SOLUSDT"
+  timeframe: "15m"
+  internal_timezone: "UTC"
+  display_timezone: "Europe/Budapest"
+  placeholder_value: 50.0
+
+symbols:
+  aliases:
+    SOLUSDT: ["SOLUSDT", "SOL/USDT", "SOLUSDT.P"]
+    ETHUSDT: ["ETHUSDT", "ETH/USDT", "ETHUSDT.P"]
+    BNBUSDT: ["BNBUSDT", "BNB/USDT", "BNBUSDT.P"]
+
+files:
+  preferred_trade_files:
+    - "trades_live_{symbol}_15m.csv"
+    - "trades_live_{symbol}.csv"
+    - "trades_live.csv"
+
+  preferred_equity_files:
+    - "portfolio_equity_curve.csv"
