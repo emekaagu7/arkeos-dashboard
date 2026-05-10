@@ -57,9 +57,7 @@ export function LandingNav({
     <header className={`lp-nav${toneClass}${scrolled ? " lp-nav--scrolled" : ""}`}>
       <div className="lp-wrap lp-nav-inner">
         <button type="button" className="lp-nav-brand" onClick={() => go("landing")}>
-          <div className="lp-nav-wordmark">
-            Arkeos<span className="lp-nav-dot">.</span>
-          </div>
+          <img src="/arkeos-logo.png" alt="Arkeos" height={32} style={{ width: "auto" }} />
         </button>
 
         <nav className="lp-nav-links" aria-label="Primary navigation">

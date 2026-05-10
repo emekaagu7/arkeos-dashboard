@@ -15,7 +15,7 @@ export function PlatformTopbar({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
     <header className={`platform-topbar platform-topbar--${tone}`}>
       <Link to="/" className="platform-topbar-brand platform-topbar-brand--lockup">
-        <img src="/arkeos-logo.png" alt="Arkeos" height={32} width="auto" />
+        <img src="/arkeos-logo.png" alt="Arkeos" height={32} style={{ width: "auto" }} />
       </Link>
       <nav className="platform-topbar-nav" aria-label="Arkeos platform navigation">
         {NAV.map(({ to, label, Icon }) => (
